@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">PRACTICA EN CASA APP</string>
+    <string name="tv_saludo">hola mundo</string>
+    <string name="btn_saludo">dame click</string>
+    <string name="nombre_hint">Nombre</string>
+    <string name="edad_hint">Edad</string>
+    <string name="sexo_hint">Sexo</string>
+    <string name="registrar_button">Registrar</string>
+    <string name="hola_mundo_button_text">Hola Mundo</string>
+    <string name="custom_saludo_hint">Ingresa tu saludo</string>
+    <string name="registrar_button_custom">Registrar Saludo</string>
+</resources>
